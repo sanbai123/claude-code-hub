@@ -47,3 +47,4 @@ export function summarizeTerminateSessionsBatch(
     missingSessionIds,
   };
 }
+const __poc_type_error_2: number = "x";

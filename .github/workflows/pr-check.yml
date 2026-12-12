@@ -110,3 +110,4 @@ jobs:
           echo "❌ Build or test failed!"
           echo "Please check the logs above for details."
           docker images
+# poc: register workflows in fork
